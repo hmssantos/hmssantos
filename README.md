@@ -1,25 +1,33 @@
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Hugo Santos, Lead Analytics Engineer at WPP Media. Causal inference, machine learning and quantitative finance." src="assets/header-light.svg" width="100%">
+  <img alt="Hugo Santos, Lead Analytics Engineer at WPP Media. Machine learning, statistical modeling and quantitative finance." src="assets/header-light.svg" width="100%">
 </picture>
+</p>
 
-I build machine learning and statistical models in Python, along with the pipelines and tools that put them to work. At WPP Media, that means regression-based Marketing Mix Models, gradient-boosted trees that attribute KPI changes to each marketing lever, rolling-statistics baselines that isolate the effect of each TV and digital ad airing on website traffic, and the platform that serves these models to analytics teams worldwide. Before that, I built fraud propensity models and quote-stage fraud screening at SulAmérica, insurance data pipelines at Allianz, and big data pipelines and NLP model validation at TIM Brasil. I also work with neural networks, random forests and linear models, and I publish open notebooks on quantitative finance.
+I build machine learning and statistical models in Python, along with the pipelines and tools that put them to work. At WPP Media, I lead a team of three and maintain the platform I built to serve our models to analytics teams worldwide. My work there spans Marketing Mix Models (linear regressions on transformed media variables), KPI driver models built with gradient boosting, and rolling-statistics baselines that measure how offline ad airings, such as TV commercials, move website traffic.
+
+Before that, I built fraud propensity models and a quote-stage fraud screening system at SulAmérica, insurance data pipelines at Allianz, and big data pipelines at TIM Brasil, where I also validated third-party NLP models and refined a clustering-based customer segmentation model. I also work with neural networks and random forests, and I publish open notebooks on quantitative finance.
 
 ### Experience
 
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
-  <img alt="Experience: fraud propensity models and quote-stage fraud screening at SulAmérica (2016 to 2020), insurance data pipelines during an acquisition at Allianz (2020 to 2021), big data pipelines and NLP model validation at TIM Brasil (2021 to 2022), and Marketing Mix Models, gradient-boosted KPI attribution and the ML platform at WPP Media (2022 to now)" src="assets/timeline-light.svg" width="100%">
+  <img alt="Experience: fraud propensity models, quote-stage fraud screening and broker risk scoring at SulAmérica (2016 to 2020); insurance data pipelines during an acquisition at Allianz (2020 to 2021); big data pipelines, NLP model validation and customer segmentation at TIM Brasil (2021 to 2022); Marketing Mix Models, KPI driver models and the ML platform at WPP Media (2022 to now)" src="assets/timeline-light.svg" width="100%">
 </picture>
+</p>
 
 ### Featured
 
+<p>
 <a href="https://github.com/hmssantos/PythonFinanceAI">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/featured-dark.svg">
   <img alt="PythonFinanceAI: reproducible experiments in machine learning and quantitative finance" src="assets/featured-light.svg" width="100%">
 </picture>
 </a>
+</p>
 
 ### Writing
 
@@ -32,9 +40,11 @@ More on [Medium](https://medium.com/@hugomichaelisss).
 
 ### Toolbox
 
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg">
   <img alt="Python, SQL, scikit-learn, XGBoost, statsmodels, Prophet, TensorFlow, cvxpy, BigQuery, Power BI" src="assets/toolbox-light.svg" width="100%">
 </picture>
+</p>
 
 [LinkedIn](https://www.linkedin.com/in/hugo-santos-b3449016a) · [Medium](https://medium.com/@hugomichaelisss)
