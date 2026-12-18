@@ -3,13 +3,13 @@
   <img alt="Hugo Santos, Lead Analytics Engineer at WPP Media. Causal inference, machine learning and quantitative finance." src="assets/header-light.svg" width="100%">
 </picture>
 
-I build machine learning and statistical models in Python, along with the pipelines and tools that put them to work. At WPP Media, that means Marketing Mix Models, gradient-boosted tree models that attribute KPI changes to each marketing lever, statistical spot-lift models built on rolling-statistics baselines for TV and digital campaigns, and the platform that serves these models to analytics teams worldwide. Before that, I built fraud propensity models and quote-stage fraud screening at SulAmérica, insurance data pipelines at Allianz, and big data pipelines and NLP model validation at TIM Brasil. I also work with neural networks, random forests and linear models, and I publish open notebooks on quantitative finance.
+I build machine learning and statistical models in Python, along with the pipelines and tools that put them to work. At WPP Media, that means regression-based Marketing Mix Models, gradient-boosted trees that attribute KPI changes to each marketing lever, rolling-statistics baselines that isolate the effect of each TV and digital ad airing on website traffic, and the platform that serves these models to analytics teams worldwide. Before that, I built fraud propensity models and quote-stage fraud screening at SulAmérica, insurance data pipelines at Allianz, and big data pipelines and NLP model validation at TIM Brasil. I also work with neural networks, random forests and linear models, and I publish open notebooks on quantitative finance.
 
 ### Experience
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
-  <img alt="Experience: fraud propensity models and quote-stage fraud screening at SulAmérica (2016 to 2020), insurance data pipelines during an acquisition at Allianz (2020 to 2021), big data pipelines and NLP model validation at TIM Brasil (2021 to 2022), and MMM, spot lift and causal KPI models with their platform at WPP Media (2022 to now)" src="assets/timeline-light.svg" width="100%">
+  <img alt="Experience: fraud propensity models and quote-stage fraud screening at SulAmérica (2016 to 2020), insurance data pipelines during an acquisition at Allianz (2020 to 2021), big data pipelines and NLP model validation at TIM Brasil (2021 to 2022), and Marketing Mix Models, gradient-boosted KPI attribution and the ML platform at WPP Media (2022 to now)" src="assets/timeline-light.svg" width="100%">
 </picture>
 
 ### Featured
